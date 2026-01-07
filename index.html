@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Learning English - Tenses</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="navbar__logo">
+            <i class="fas fa-graduation-cap"></i>
+            <span>Learning English</span>
+        </div>
+        <div class="navbar__menu">
+            <a href="#" class="navbar__link">Home</a>
+            <a href="quiz.html" class="navbar__link">Quiz</a>
+            <a href="#" class="navbar__link">Contact</a>
+            <a href="learn_more_page.html.html" class="navbar__link">Learn More</a>
+        </div>
+        <div class="navbar__actions">
+            <a href="#" class="btn">Sign Up</a>
+        </div>
+    </nav>
+
+    <section class="slider">
+        <div class="slider__wrapper" id="slider-wrapper">
+            <div class="slider__item active">
+                <img src="book.jpeg" alt="English Learning 1">
+            </div>
+            <div class="slider__item">
+                <img src="How-to-Learn-English-Speaking-at-Home.jpg" alt="English Learning 2">
+            </div>
+            <div class="slider__item">
+                <img src="4-dasar-public-speaking-yang-wajib-anda-kuasai.jpg" alt="English Learning 3">
+            </div>
+        </div>
+        <div class="slider__controls">
+            <button class="slider__btn prev" id="prev-btn">&#10094;</button>
+            <button class="slider__btn next" id="next-btn">&#10095;</button>
+        </div>
+    </section>
+
+    <script>
+        const sliderWrapper = document.getElementById('slider-wrapper');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        const sliderItems = document.querySelectorAll('.slider__item');
+        let currentIndex = 0;
+
+        function showSlide(index) {
+            sliderItems.forEach((item, i) => {
+                if (i === index) {
+                    item.classList.add('active');
+                } else {
+                    item.classList.remove('active');
+                }
+            });
+        }
+
+        prevBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex > 0) ? currentIndex - 1 : sliderItems.length - 1;
+            showSlide(currentIndex);
+        });
+
+        nextBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex < sliderItems.length - 1) ? currentIndex + 1 : 0;
+            showSlide(currentIndex);
+        });
+
+        // Initial display
+        window.onload = () => {
+            showSlide(currentIndex);
+        };
+    </script>
+
+
+    <section class="hero">
+        <div class="hero__intro">
+            <h3>Master English Tenses Easily</h3>
+            <p>Learn English grammar step by step with clear examples and explanations.</p>
+            <div class="hero__actions">
+                <a href="getstarted.html" class="btn">Get Started</a>
+                <a href="learn_more_page.html" class="btn btn--secondary">Learn More</a>
+            </div>
+        </div>
+        <img src="https://source.unsplash.com/380x380/?english,learning" alt="Learning English" class="hero__image">
+    </section>
+
+    <section class="learning-programs">
+        <div class="showcase__header">
+            <h3>English Tenses Topics</h3>
+            <a href="#" class="btn">See All</a>
+        </div>
+
+        <div class="category">
+            <div class="category__header">
+                <div class="category__title">
+                    <i class="fas fa-clock"></i>
+                    <a href="pct.html"><h4>Past Continuous Tense</h4></a>
+                </div>
+                <div class="category__desc">
+                    <p>Describes actions that were happening at a specific time in the past. Example: "I was reading a book at 8 PM."</p>
+                    <a href="pct.html"><i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="category">
+            <div class="category__header">
+                <div class="category__title">
+                    <i class="fas fa-check-circle"></i>
+                    <a href="ppt.html"><h4>Present Perfect Tense</h4></a>
+                </div>
+                <div class="category__desc">
+                    <p>Used for actions that happened at an unspecified time before now. Example: "She has visited Paris."</p>
+                    <a href="ppt.html"><i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="category">
+            <div class="category__header">
+                <div class="category__title">
+                    <i class="fas fa-calendar-alt"></i>
+                    <a href="ft.html"><h4>Future Tense</h4></a>
+                </div>
+                <div class="category__desc">
+                    <p>Describes actions that will happen in the future. Example: "They will travel to Japan next year."</p>
+                    <a href="ft.html"><i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="contact">
+        <h5>Contact Us</h5>
+        <h2>Ready to Improve Your English?</h2>
+        <a href="#" class="btn">Contact Now</a>
+        <p>Email: <span>learn@englishgram.com</span></p>
+    </section>
+
+</body>
+</html>

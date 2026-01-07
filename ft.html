@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Future Tense</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Gunakan CSS dari template sebelumnya */
+    .tense-page {
+      max-width: 800px;
+      margin: 2rem auto;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      opacity: 0;
+      animation: fadeIn 1s ease-out forwards;
+    }
+
+    .tense-page h2,
+    .tense-page h3,
+    .tense-page p,
+    .tense-page ul,
+    .example,
+    .back-link {
+      opacity: 0;
+      animation: fadeIn 0.8s ease-out forwards;
+    }
+
+    .tense-page h2 { animation-delay: 0.2s; color: #0077cc; }
+    .tense-page h3 { animation-delay: 0.4s; color: #005fa3; margin-top: 1.5rem; }
+    .tense-page p { animation-delay: 0.6s; line-height: 1.6; }
+    .tense-page ul { animation-delay: 0.8s; margin-left: 1.5rem; }
+    .example { animation-delay: 1s; background: #e6f3ff; border-left: 5px solid #0077cc; padding: 1rem; border-radius: 5px; font-style: italic; margin: 1rem 0; }
+    .back-link { animation-delay: 1.2s; display: inline-block; margin-top: 2rem; color: #0077cc; text-decoration: none; }
+
+    .back-link:hover { text-decoration: underline; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+      <div class="navbar__logo">
+          <i class="fas fa-graduation-cap"></i>
+          <span>Learning English</span>
+      </div>
+      <div class="navbar__menu">
+          <a href="index.html" class="navbar__link">Home</a>
+          <a href="quiz.html" class="navbar__link">Quiz</a>
+          <a href="#" class="navbar__link">Contact</a>
+          <a href="learn_more_page.html" class="navbar__link">Learn More</a>
+      </div>
+      <div class="navbar__actions">
+          <a href="#" class="btn">Sign Up</a>
+      </div>
+  </nav>
+
+  <section class="tense-page">
+    <h2>Future Tense</h2>
+    <p><strong>Future Tense</strong> is used to describe actions that will happen at a later time. It is one of the most common tenses in English and has several forms that express intentions, predictions, or scheduled events in the future.</p>
+
+    <h3>Common Forms of Future Tense:</h3>
+    <ul>
+      <li><strong>Simple Future</strong> (will + base verb)</li>
+      <li><strong>Be going to</strong> + base verb</li>
+      <li><strong>Present Continuous</strong> for future arrangements</li>
+      <li><strong>Simple Present</strong> for scheduled events</li>
+    </ul>
+
+    <h3>1. Simple Future Tense</h3>
+    <p><strong>Structure:</strong> Subject + will + base verb</p>
+    <p>Used to express future decisions made at the moment of speaking or predictions.</p>
+    <div class="example">
+      I will call you later.<br>
+      She will arrive tomorrow.
+    </div>
+
+    <h3>2. Be Going To</h3>
+    <p><strong>Structure:</strong> Subject + be (am/is/are) + going to + base verb</p>
+    <p>Used for planned actions or when there's evidence something will happen.</p>
+    <div class="example">
+      We are going to visit Grandma this weekend.<br>
+      Look at those clouds! It is going to rain.
+    </div>
+
+    <h3>3. Present Continuous for Future</h3>
+    <p><strong>Structure:</strong> Subject + am/is/are + verb-ing</p>
+    <p>Used when an event is already arranged or planned.</p>
+    <div class="example">
+      I am meeting Sarah at 6 PM.<br>
+      They are leaving for Bali next Monday.
+    </div>
+
+    <h3>4. Simple Present for Scheduled Events</h3>
+    <p><strong>Structure:</strong> Subject + base verb (for routines or timetables)</p>
+    <p>Used when talking about official schedules or fixed plans (especially transportation).</p>
+    <div class="example">
+      The train departs at 9 AM.<br>
+      My flight leaves at noon.
+    </div>
+
+    <h3>Time Expressions Often Used:</h3>
+    <ul>
+      <li>Tomorrow</li>
+      <li>Next week/month/year</li>
+      <li>In a few minutes/hours</li>
+      <li>Soon, later, in the future</li>
+    </ul>
+
+    <h3>Examples Sentences:</h3>
+    <div class="example">
+      I will study English tonight.<br>
+      They are going to travel to Japan next year.<br>
+      She is having a meeting tomorrow morning.<br>
+      The bus arrives at 8 o’clock sharp.
+    </div>
+
+    <a href="index.html" class="back-link">&larr; Back to Home</a>
+  </section>
+
+</body>
+</html>

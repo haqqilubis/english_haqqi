@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Present Perfect Tense - Learning English</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap');
+        /* Font and Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            background-color: #0077cc;
+            color: #fff;
+        }
+
+        /* General Content Section Styling for consistency */
+        .content-section {
+            max-width: 900px;
+            margin: 2rem auto;
+            background: #fff;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            opacity: 0; /* Hidden initially for animation */
+            animation: fadeIn 1s ease-out forwards; /* Main section fade in */
+        }
+
+        .content-section h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #0077cc;
+            margin-bottom: 2rem;
+            text-align: center;
+            opacity: 0; /* Hidden initially for animation */
+            animation: fadeIn 0.8s ease-out forwards 0.2s; /* Staggered animation */
+        }
+
+        .content-section h2 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: #005fa3;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 0.5rem;
+            opacity: 0; /* Hidden initially for animation */
+            animation: fadeIn 0.8s ease-out forwards 0.4s; /* Staggered animation */
+        }
+
+        .content-section h3 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #333;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            opacity: 0; /* Hidden initially for animation */
+            animation: fadeIn 0.8s ease-out forwards 0.6s; /* Staggered animation */
+        }
+
+        .content-section p {
+            margin-bottom: 1rem;
+            line-height: 1.6;
+            opacity: 0; /* Hidden initially for animation */
+            animation: fadeIn 0.8s ease-out forwards 0.8s; /* Staggered animation */
+        }
+
+        .content-section ul,
+        .content-section ol {
+            list-style-type: disc;
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+            opacity: 0; /* Hidden initially for animation */
+            animation: fadeIn 0.8s ease-out forwards 1s; /* Staggered animation */
+        }
+
+        .content-section strong {
+            color: #0077cc;
+        }
+
+        .example {
+            font-style: italic;
+            color: #555;
+            margin-top: 0.5rem;
+            padding-left: 1rem;
+            border-left: 3px solid #ffc107;
+            margin-bottom: 1rem;
+            opacity: 0; /* Hidden initially for animation */
+            animation: fadeIn 0.8s ease-out forwards 1.2s; /* Staggered animation */
+        }
+
+        /* Keyframe for fade-in animation */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Navbar Specific Styles (copied from main_page) */
+        .navbar__logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .navbar__menu {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .navbar__link {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .navbar__link:hover {
+            text-decoration: underline;
+        }
+
+        .navbar__actions .btn {
+            background-color: #fff;
+            color: #0077cc;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* Button styling (copied from main_page) */
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background-color: #0077cc;
+            color: #fff;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #005fa3;
+        }
+
+        /* Responsive for mobile devices (copied from main_page) */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 1rem;
+            }
+
+            .navbar__menu {
+                flex-direction: column;
+                width: 100%;
+                gap: 0.5rem;
+                margin-top: 1rem;
+            }
+
+            .navbar__actions {
+                margin-top: 1rem;
+                width: 100%;
+                text-align: center;
+            }
+
+            .navbar__link, .navbar__actions .btn {
+                width: 100%;
+                text-align: left;
+            }
+
+            .content-section {
+                margin: 1rem;
+                padding: 1rem;
+            }
+            .content-section h1 {
+                font-size: 2rem;
+            }
+            .content-section h2 {
+                font-size: 1.5rem;
+            }
+            .content-section h3 {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="navbar__logo">
+            <i class="fas fa-graduation-cap"></i>
+            <span>Learning English</span>
+        </div>
+        <div class="navbar__menu">
+            <a href="index.html" class="navbar__link">Home</a>
+            <a href="quiz.html" class="navbar__link">Quiz</a>
+            <a href="#" class="navbar__link">Contact</a>
+            <a href="learn_more_page.html" class="navbar__link">Learn More</a>
+        </div>
+        <div class="navbar__actions">
+            <a href="#" class="btn">Sign Up</a>
+        </div>
+    </nav>
+
+    <section class="content-section">
+        <h1>Present Perfect Tense: In-depth Explanation</h1>
+        <p>The Present Perfect Tense is one of the most frequently used tenses in English, yet it is often one of the most confusing for learners. This tense bridges the past and the present, showing a connection between an action that happened in the past and the current situation or time.</p>
+
+        <h2>Structure of the Present Perfect Tense</h2>
+        <p>The basic structure of the Present Perfect Tense is as follows:</p>
+        <p><strong>Subject + have/has + Past Participle (Verb 3)</strong></p>
+        <ul>
+            <li>Use <strong>have</strong> for subjects I, You, We, They, and plural nouns.</li>
+            <li>Use <strong>has</strong> for subjects He, She, It, and singular nouns.</li>
+            <li>The <strong>Past Participle (Verb 3)</strong> is the third form of the verb. For regular verbs, this is usually the same as the Past Simple (Verb 2) form by adding -ed (e.g., *walked, played*). For irregular verbs, the form varies and must be memorized (e.g., *go - went - gone, eat - ate - eaten*).</li>
+        </ul>
+        <div class="example">
+            <p><em>I <strong>have finished</strong> my work.</em></p>
+            <p><em>She <strong>has seen</strong> that movie before.</em></p>
+        </div>
+
+        <h2>Main Functions and Uses</h2>
+        <p>The Present Perfect Tense has several main functions that differentiate it from other tenses:</p>
+
+        <h3>1. Actions that Started in the Past and Continue to the Present</h3>
+        <p>Used to describe actions or situations that began in the past and are still ongoing or have relevance up to the present moment. It is often used with adverbs of time such as <strong>'for'</strong> and <strong>'since'</strong>.</p>
+        <ul>
+            <li><strong>For:</strong> Used to indicate a duration of time.</li>
+            <div class="example">
+                <p><em>They <strong>have lived</strong> in Jakarta for ten years.</em> (They still live there.)</p>
+                <p><em>I <strong>have studied</strong> English for five months.</em> (I am still studying.)</p>
+            </div>
+            <li><strong>Since:</strong> Used to indicate a starting point in time.</li>
+            <div class="example">
+                <p><em>She <strong>has worked</strong> here since 2020.</em> (She is still working here.)</p>
+                <p><em>We <strong>haven't seen</strong> him since last Christmas.</em></p>
+            </div>
+        </ul>
+
+        <h3>2. Actions Completed in the Past with a Result in the Present</h3>
+        <p>Used for actions that were completed in the past, but their result or impact is still felt or relevant in the present. The specific time of the action is not important or unknown.</p>
+        <div class="example">
+            <p><em>I <strong>have lost</strong> my keys.</em> (Result: I don't have my keys now.)</p>
+            <p><em>He <strong>has broken</strong> his leg.</em> (Result: His leg is still broken or in recovery.)</p>
+            <p><em>They <strong>have bought</strong> a new car.</em> (Result: They now have a new car.)</p>
+        </div>
+
+        <h3>3. Life Experiences (Up to Now)</h3>
+        <p>Used to talk about experiences that have or have not happened in someone's life up to the present moment. Often used with adverbs of time such as <strong>'ever'</strong> and <strong>'never'</strong>.</p>
+        <div class="example">
+            <p><em><strong>Have you ever visited</strong> London?</em></p>
+            <p><em>I <strong>have never eaten</strong> sushi.</em></p>
+            <p><em>She <strong>has travelled</strong> to many countries.</em></p>
+        </div>
+
+        <h3>4. Recently Completed Actions (with 'Just')</h3>
+        <p>When used with the adverb <strong>'just'</strong>, the Present Perfect Tense indicates an action that was completed a very short time ago.</p>
+        <div class="example">
+            <p><em>I <strong>have just finished</strong> my dinner.</em></p>
+            <p><em>They <strong>have just arrived</strong>.</em></p>
+        </div>
+
+        <h3>5. Unfinished Actions (with 'Yet' and 'Already')</h3>
+        <p><strong>'Yet'</strong> is used in negative sentences and questions for actions that are expected to happen but have not yet occurred.</p>
+        <div class="example">
+            <p><em>He <strong>hasn't called</strong> me yet.</em></p>
+            <p><em><strong>Have you finished</strong> your homework yet?</em></p>
+        </div>
+        <p><strong>'Already'</strong> is used in affirmative sentences for actions that have happened earlier than expected.</p>
+        <div class="example">
+            <p><em>We <strong>have already seen</strong> that movie.</em></p>
+            <p><em>She <strong>has already eaten</strong> breakfast.</em></p>
+        </div>
+
+        <h2>Difference with Past Simple Tense</h2>
+        <p>Often, the Present Perfect Tense is confused with the Past Simple Tense. The key differences are:</p>
+        <ul>
+            <li><strong>Past Simple Tense:</strong> Used for actions completed in the past at a specific and known time. The focus is on when the action happened.</li>
+            <div class="example">
+                <p><em>I <strong>lost</strong> my keys yesterday.</em> (Specific time: yesterday.)</p>
+                <p><em>She <strong>visited</strong> London in 2018.</em> (Specific time: 2018.)</p>
+            </div>
+            <li><strong>Present Perfect Tense:</strong> Used for actions completed in the past, but the specific time is not important, unknown, or its impact is still relevant in the present. The focus is on the result or experience.</li>
+            <div class="example">
+                <p><em>I <strong>have lost</strong> my keys.</em> (Don't know when, but the keys are still lost now.)</p>
+                <p><em>She <strong>has visited</strong> London.</em> (Life experience, not when.)</p>
+            </div>
+        </ul>
+
+        <h2>Commonly Used Time Adverbs</h2>
+        <p>Some time adverbs that often appear with the Present Perfect Tense include:</p>
+        <ul>
+            <li><strong>For</strong></li>
+            <li><strong>Since</strong></li>
+            <li><strong>Ever</strong></li>
+            <li><strong>Never</strong></li>
+            <li><strong>Just</strong></li>
+            <li><strong>Already</strong></li>
+            <li><strong>Yet</strong></li>
+            <li><strong>Recently</strong></li>
+            <li><strong>Lately</strong></li>
+            <li><strong>So far</strong></li>
+            <li><strong>Up to now</strong></li>
+        </ul>
+
+        <p>Understanding the Present Perfect Tense well will greatly help you communicate in English more accurately and naturally. Keep practicing with examples and try to use it in your daily conversations!</p>
+    </section>
+
+</body>
+</html>

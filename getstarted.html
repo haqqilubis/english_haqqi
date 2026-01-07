@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Get Started - Learning English</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .get-started-page {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background-color: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      animation: fadeIn 1s ease forwards;
+    }
+
+    .get-started-page h2 {
+      color: #0077cc;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .get-started-page p {
+      line-height: 1.6;
+      margin: 0.5rem 0 1.5rem 0;
+    }
+
+    .step-list {
+      list-style: decimal inside;
+      margin-bottom: 2rem;
+    }
+
+    .btn-start {
+      display: inline-block;
+      background-color: #0077cc;
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color 0.3s;
+    }
+
+    .btn-start:hover {
+      background-color: #005fa3;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 768px) {
+      .get-started-page {
+        padding: 1.5rem 1rem;
+      }
+
+      .btn-start {
+        display: block;
+        text-align: center;
+        width: 100%;
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar__logo">
+      <i class="fas fa-graduation-cap"></i>
+      <span>Learning English</span>
+    </div>
+    <div class="navbar__menu">
+      <a href="index.html" class="navbar__link">Home</a>
+      <a href="quiz.html" class="navbar__link">Quiz</a>
+      <a href="#" class="navbar__link">Contact</a>
+      <a href="learn_more_page.html" class="navbar__link">Learn More</a>
+    </div>
+    <div class="navbar__actions">
+      <a href="#" class="btn">Sign Up</a>
+    </div>
+  </nav>
+
+  <section class="get-started-page">
+    <h2>Welcome to Your English Learning Journey!</h2>
+    <p>Ready to master English tenses in a fun and simple way? This platform is designed to help you learn, understand, and practice English tenses with ease.</p>
+
+    <h3>Follow These Steps to Get Started:</h3>
+    <ol class="step-list">
+      <li>Start with the <strong>Learn More</strong> section to explore each tense in detail.</li>
+      <li>Read examples and structures to understand how the tense works.</li>
+      <li>Test your understanding by taking the interactive quiz.</li>
+      <li>Review your mistakes and keep practicing to improve.</li>
+    </ol>
+
+    <a href="learning.html" class="btn-start">Start Learning Now &rarr;</a>
+  </section>
+
+</body>
+</html>

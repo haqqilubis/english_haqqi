@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>English Tenses Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .quiz-container {
+      max-width: 800px;
+      margin: 2rem auto;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .quiz-container h2 {
+      color: #0077cc;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .question {
+      margin-bottom: 2rem;
+    }
+
+    .question h3 {
+      margin-bottom: 0.5rem;
+      color: #333;
+    }
+
+    .question label {
+      display: block;
+      margin-bottom: 0.5rem;
+      cursor: pointer;
+    }
+
+    .btn-submit {
+      display: block;
+      width: 100%;
+      padding: 0.75rem;
+      font-size: 1rem;
+      background-color: #0077cc;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .btn-submit:hover {
+      background-color: #005fa3;
+    }
+
+    .result {
+      text-align: center;
+      margin-top: 2rem;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="quiz-container">
+    <h2>English Tenses Quiz</h2>
+    <form id="quizForm">
+
+      <!-- Question Template -->
+      <div class="question">
+        <h3>1. She ___ when the phone rang.</h3>
+        <label><input type="radio" name="q1" value="a"> is sleeping</label>
+        <label><input type="radio" name="q1" value="b"> was sleeping</label>
+        <label><input type="radio" name="q1" value="c"> slept</label>
+        <label><input type="radio" name="q1" value="d"> sleeps</label>
+      </div>
+
+      <div class="question">
+        <h3>2. I ___ my homework before dinner yesterday.</h3>
+        <label><input type="radio" name="q2" value="a"> have done</label>
+        <label><input type="radio" name="q2" value="b"> did</label>
+        <label><input type="radio" name="q2" value="c"> had done</label>
+        <label><input type="radio" name="q2" value="d"> was doing</label>
+      </div>
+
+      <div class="question">
+        <h3>3. They ___ soccer at 5 PM yesterday.</h3>
+        <label><input type="radio" name="q3" value="a"> played</label>
+        <label><input type="radio" name="q3" value="b"> were playing</label>
+        <label><input type="radio" name="q3" value="c"> have played</label>
+        <label><input type="radio" name="q3" value="d"> had played</label>
+      </div>
+
+      <div class="question">
+        <h3>4. I ___ him several times.</h3>
+        <label><input type="radio" name="q4" value="a"> saw</label>
+        <label><input type="radio" name="q4" value="b"> have seen</label>
+        <label><input type="radio" name="q4" value="c"> was seeing</label>
+        <label><input type="radio" name="q4" value="d"> had seen</label>
+      </div>
+
+      <div class="question">
+        <h3>5. By the time we arrive, the show ___.</h3>
+        <label><input type="radio" name="q5" value="a"> will start</label>
+        <label><input type="radio" name="q5" value="b"> is starting</label>
+        <label><input type="radio" name="q5" value="c"> will have started</label>
+        <label><input type="radio" name="q5" value="d"> starts</label>
+      </div>
+
+      <div class="question">
+        <h3>6. While I ___, she was cooking dinner.</h3>
+        <label><input type="radio" name="q6" value="a"> watched TV</label>
+        <label><input type="radio" name="q6" value="b"> was watching TV</label>
+        <label><input type="radio" name="q6" value="c"> have watched TV</label>
+        <label><input type="radio" name="q6" value="d"> had watched TV</label>
+      </div>
+
+      <div class="question">
+        <h3>7. We ___ to Paris twice this year.</h3>
+        <label><input type="radio" name="q7" value="a"> go</label>
+        <label><input type="radio" name="q7" value="b"> went</label>
+        <label><input type="radio" name="q7" value="c"> have gone</label>
+        <label><input type="radio" name="q7" value="d"> were going</label>
+      </div>
+
+      <div class="question">
+        <h3>8. I ___ English since I was ten.</h3>
+        <label><input type="radio" name="q8" value="a"> learn</label>
+        <label><input type="radio" name="q8" value="b"> learned</label>
+        <label><input type="radio" name="q8" value="c"> have been learning</label>
+        <label><input type="radio" name="q8" value="d"> am learning</label>
+      </div>
+
+      <div class="question">
+        <h3>9. He ___ his work by next week.</h3>
+        <label><input type="radio" name="q9" value="a"> will finish</label>
+        <label><input type="radio" name="q9" value="b"> will have finished</label>
+        <label><input type="radio" name="q9" value="c"> has finished</label>
+        <label><input type="radio" name="q9" value="d"> finished</label>
+      </div>
+
+      <div class="question">
+        <h3>10. When I got home, my parents ___ dinner.</h3>
+        <label><input type="radio" name="q10" value="a"> cooked</label>
+        <label><input type="radio" name="q10" value="b"> were cooking</label>
+        <label><input type="radio" name="q10" value="c"> cook</label>
+        <label><input type="radio" name="q10" value="d"> have cooked</label>
+      </div>
+
+      <button type="submit" class="btn-submit">Submit Quiz</button>
+      <div class="result" id="result"></div>
+    </form>
+  </section>
+
+  <script>
+    const quizForm = document.getElementById("quizForm");
+    const resultDiv = document.getElementById("result");
+    const correctAnswers = {
+      q1: "b",
+      q2: "c",
+      q3: "b",
+      q4: "b",
+      q5: "c",
+      q6: "b",
+      q7: "c",
+      q8: "c",
+      q9: "b",
+      q10: "b"
+    };
+
+    quizForm.addEventListener("submit", function(e) {
+      e.preventDefault();
+      let score = 0;
+      let total = 10;
+
+      for (let i = 1; i <= total; i++) {
+        const q = "q" + i;
+        const answer = quizForm[q].value;
+        if (answer === correctAnswers[q]) {
+          score++;
+        }
+      }
+
+      resultDiv.innerHTML = `You scored ${score} out of ${total}!`;
+    });
+  </script>
+</body>
+</html>
